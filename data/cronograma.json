@@ -1,0 +1,122 @@
+[
+  {
+    "id_tarea": "T-001",
+    "id_proyecto": "PRY-001",
+    "fase": "Preparación",
+    "tarea": "Diseño ejecutivo",
+    "fecha_inicio": "2026-02-01",
+    "fecha_fin": "2026-03-15",
+    "responsable": "Consultoría",
+    "avance_pct": 100,
+    "dependencia": "",
+    "observaciones": ""
+  },
+  {
+    "id_tarea": "T-002",
+    "id_proyecto": "PRY-001",
+    "fase": "Obra",
+    "tarea": "Movimiento de suelo",
+    "fecha_inicio": "2026-03-16",
+    "fecha_fin": "2026-05-15",
+    "responsable": "Contratista",
+    "avance_pct": 100,
+    "dependencia": "T-001",
+    "observaciones": ""
+  },
+  {
+    "id_tarea": "T-003",
+    "id_proyecto": "PRY-001",
+    "fase": "Obra",
+    "tarea": "Estructura y cerramientos",
+    "fecha_inicio": "2026-05-16",
+    "fecha_fin": "2026-09-30",
+    "responsable": "Contratista",
+    "avance_pct": 45,
+    "dependencia": "T-002",
+    "observaciones": ""
+  },
+  {
+    "id_tarea": "T-004",
+    "id_proyecto": "PRY-001",
+    "fase": "Cierre",
+    "tarea": "Equipamiento y recepción",
+    "fecha_inicio": "2026-10-01",
+    "fecha_fin": "2026-11-30",
+    "responsable": "Unidad Técnica",
+    "avance_pct": 0,
+    "dependencia": "T-003",
+    "observaciones": ""
+  },
+  {
+    "id_tarea": "T-005",
+    "id_proyecto": "PRY-002",
+    "fase": "Preparación",
+    "tarea": "Estudios y proyecto",
+    "fecha_inicio": "2026-04-15",
+    "fecha_fin": "2026-08-31",
+    "responsable": "Consultoría",
+    "avance_pct": 60,
+    "dependencia": "",
+    "observaciones": ""
+  },
+  {
+    "id_tarea": "T-006",
+    "id_proyecto": "PRY-002",
+    "fase": "Obra",
+    "tarea": "Tramo 1",
+    "fecha_inicio": "2026-09-01",
+    "fecha_fin": "2026-12-31",
+    "responsable": "Contratista",
+    "avance_pct": 0,
+    "dependencia": "T-005",
+    "observaciones": ""
+  },
+  {
+    "id_tarea": "T-007",
+    "id_proyecto": "PRY-002",
+    "fase": "Obra",
+    "tarea": "Tramo 2",
+    "fecha_inicio": "2027-01-01",
+    "fecha_fin": "2027-03-31",
+    "responsable": "Contratista",
+    "avance_pct": 0,
+    "dependencia": "T-006",
+    "observaciones": ""
+  },
+  {
+    "id_tarea": "T-008",
+    "id_proyecto": "PRY-003",
+    "fase": "Preparación",
+    "tarea": "Diagnóstico ambiental",
+    "fecha_inicio": "2026-01-10",
+    "fecha_fin": "2026-02-28",
+    "responsable": "Equipo Ambiental",
+    "avance_pct": 100,
+    "dependencia": "",
+    "observaciones": ""
+  },
+  {
+    "id_tarea": "T-009",
+    "id_proyecto": "PRY-003",
+    "fase": "Intervención",
+    "tarea": "Restauración vegetal",
+    "fecha_inicio": "2026-03-01",
+    "fecha_fin": "2026-07-31",
+    "responsable": "Contratista",
+    "avance_pct": 65,
+    "dependencia": "T-008",
+    "observaciones": ""
+  },
+  {
+    "id_tarea": "T-010",
+    "id_proyecto": "PRY-003",
+    "fase": "Seguimiento",
+    "tarea": "Monitoreo y cierre",
+    "fecha_inicio": "2026-08-01",
+    "fecha_fin": "2026-09-15",
+    "responsable": "Equipo Ambiental",
+    "avance_pct": 0,
+    "dependencia": "T-009",
+    "observaciones": ""
+  }
+]

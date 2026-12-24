@@ -1,0 +1,81 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_proyecto": "PRY-001",
+        "nombre": "Centro logístico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.608,
+          -25.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_proyecto": "PRY-002",
+        "nombre": "Mejoramiento vial"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -54.65,
+            -25.535
+          ],
+          [
+            -54.625,
+            -25.52
+          ],
+          [
+            -54.59,
+            -25.5
+          ],
+          [
+            -54.555,
+            -25.485
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_proyecto": "PRY-003",
+        "nombre": "Área de intervención ambiental"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.635,
+              -25.485
+            ],
+            [
+              -54.6,
+              -25.48
+            ],
+            [
+              -54.585,
+              -25.505
+            ],
+            [
+              -54.62,
+              -25.515
+            ],
+            [
+              -54.635,
+              -25.485
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+CLAVE: id_proyecto
+
+Estructura:
+index.html
+css/estilos.css
+js/app.js
+data/proyectos.json
+data/cronograma.json
+data/proyectos.geojson
+plantillas/plantilla_proyectos_cronograma.xlsx
+herramientas/excel_a_json.py
+
+Campos mínimos de proyecto: id_proyecto, nombre, tipo_geometria, fecha_inicio, fecha_fin, inversion_estimada, moneda, avance_pct, archivo_geometria.
+Campos mínimos de tarea: id_tarea, id_proyecto, fase, tarea, fecha_inicio, fecha_fin, responsable, avance_pct.
