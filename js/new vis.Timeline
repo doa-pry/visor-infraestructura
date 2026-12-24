@@ -1,0 +1,10 @@
+{
+    stack: true,
+    orientation: "top",
+    height: "320px",
+    maxHeight: "320px",
+    verticalScroll: true,
+    horizontalScroll: true,
+    zoomKey: "ctrlKey",
+    locale: "es"
+}
