@@ -1,0 +1,53 @@
+[
+  {
+    "id_proyecto": "PRY-001",
+    "nombre": "Centro logístico",
+    "tipo_geometria": "Punto",
+    "categoria": "Edificación",
+    "estado": "En ejecución",
+    "responsable": "Unidad Técnica",
+    "fecha_inicio": "2026-02-01",
+    "fecha_fin": "2026-11-30",
+    "inversion_estimada": 3200000,
+    "moneda": "USD",
+    "avance_pct": 45,
+    "color": "#D99058",
+    "archivo_geometria": "proyectos.geojson",
+    "descripcion": "Construcción de centro logístico regional",
+    "url_documento": ""
+  },
+  {
+    "id_proyecto": "PRY-002",
+    "nombre": "Mejoramiento vial",
+    "tipo_geometria": "Polilínea",
+    "categoria": "Vialidad",
+    "estado": "Planificado",
+    "responsable": "Dirección de Obras",
+    "fecha_inicio": "2026-04-15",
+    "fecha_fin": "2027-03-31",
+    "inversion_estimada": 7800000,
+    "moneda": "USD",
+    "avance_pct": 10,
+    "color": "#A76D3B",
+    "archivo_geometria": "proyectos.geojson",
+    "descripcion": "Rehabilitación y pavimentación de corredor vial",
+    "url_documento": ""
+  },
+  {
+    "id_proyecto": "PRY-003",
+    "nombre": "Área de intervención ambiental",
+    "tipo_geometria": "Polígono",
+    "categoria": "Ambiente",
+    "estado": "En ejecución",
+    "responsable": "Equipo Ambiental",
+    "fecha_inicio": "2026-01-10",
+    "fecha_fin": "2026-09-15",
+    "inversion_estimada": 950000,
+    "moneda": "USD",
+    "avance_pct": 62,
+    "color": "#7E8B55",
+    "archivo_geometria": "proyectos.geojson",
+    "descripcion": "Restauración y manejo de área degradada",
+    "url_documento": ""
+  }
+]
